@@ -8,6 +8,7 @@ Track job applications and their status.
 - Add and delete applications
 - Change status: Applied, Interview, Offer, Rejected
 - Filter by status with counts
+- Import applications from a CSV file (see sample.csv)
 
 ## Requirements
 Python 3.10+ and Node.js 20+
@@ -34,6 +35,7 @@ Open http://localhost:5173. API docs: http://localhost:8000/docs
 |---|---|---|
 | GET | /applications | List all |
 | POST | /applications | Add |
+| POST | /import | Import CSV text |
 | PUT | /applications/{id} | Update |
 | DELETE | /applications/{id} | Delete |
 | GET | /summary | Count by status |
